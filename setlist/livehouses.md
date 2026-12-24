@@ -12,7 +12,7 @@ ___
 {:.table-livehouse}
 |回数|ライブハウス名|最終演奏|
 |---|---|-------|
-|16|[下北沢Shangri-La](livehouse012.html)|2026-04-05|
+|17|[下北沢Shangri-La](livehouse012.html)|2026-12-25|
 |12|[渋谷Spotify O-Crest](livehouse008.html)|2025-12-31|
 |8|[大阪Music Club JANUS](livehouse016.html)|2026-01-31|
 |7|[渋谷Milkyway](livehouse010.html)|2026-06-26|

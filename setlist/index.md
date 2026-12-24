@@ -41,6 +41,7 @@ title: Top | 3markets セットリスト統計
 {:.table-lives}
 |日付|ライブタイトル|ライブハウス|出演者|コメント|
 |---|------------|----------|-----|------|
+|<span class="nowrap">2026-12-25</span>|[TOKYO MERRY CHRISTMAS 2026](live317.html)|[下北沢Shangri-La](livehouse012.html)|3markets[ ] / 出演者多数||
 |<span class="nowrap">2026-12-09</span>|[フロムライブハウス by 2ndLINE](live316.html)|[福島LIVE SQUARE 2nd LINE](livehouse164.html)|3markets[ ] / かずき山盛り / 三四少女||
 |<span class="nowrap">2026-12-05</span>|[下北沢にて’26](live315.html)|[下北沢周辺サーキット](livehouse163.html)|3markets[ ] / 出演者多数||
 |<span class="nowrap">2026-11-23</span>|[死んでも夏休みツアー](live300.html)|[上諏訪clubrockhearts](livehouse144.html)|3markets[ ] / and more||
@@ -50,7 +51,6 @@ title: Top | 3markets セットリスト統計
 |<span class="nowrap">2026-11-12</span>|[死んでも夏休みツアー](live297.html)|[金沢vanvanV4](livehouse109.html)|3markets[ ] / Gum-9||
 |<span class="nowrap">2026-11-01</span>|[岐療祭2026](live314.html)|[岐阜医療科学大学 関キャンパス](livehouse162.html)|3markets[ ]||
 |<span class="nowrap">2026-10-31</span>|[死んでも夏休みツアー](live296.html)|[福岡OP&#39;s](livehouse132.html)|3markets[ ] / and more||
-|<span class="nowrap">2026-10-30</span>|[死んでも夏休みツアー](live295.html)|[鹿児島SR HALL](livehouse148.html)|3markets[ ] / 稲生司||
 
 
 
@@ -61,7 +61,7 @@ title: Top | 3markets セットリスト統計
 {:.table-livehouse}
 |回数|ライブハウス名|最終演奏|
 |---|---|-------|
-|16|[下北沢Shangri-La](livehouse012.html)|2026-04-05|
+|17|[下北沢Shangri-La](livehouse012.html)|2026-12-25|
 |12|[渋谷Spotify O-Crest](livehouse008.html)|2025-12-31|
 |8|[大阪Music Club JANUS](livehouse016.html)|2026-01-31|
 |7|[渋谷Milkyway](livehouse010.html)|2026-06-26|
