@@ -22,11 +22,11 @@ title: Top | 3markets セットリスト統計
 {:.table-song}
 |回数|曲名|最終演奏|
 |---|---|-------|
-|60|[社会のゴミカザマタカフミ](song002.html)|2026-12-09|
-|58|[サイゼ](song004.html)|2026-12-09|
-|57|[整形大賛成](song005.html)|2026-12-09|
+|59|[社会のゴミカザマタカフミ](song002.html)|2026-12-09|
+|57|[サイゼ](song004.html)|2026-12-09|
+|56|[整形大賛成](song005.html)|2026-12-09|
 |53|[ね。](song076.html)|2026-12-09|
-|46|[あやまれ](song110.html)|2026-12-05|
+|45|[あやまれ](song110.html)|2026-12-05|
 |38|[底辺の恋 - 2025 ver.](song112.html)|2026-12-09|
 |31|[カニ大好き](song079.html)|2026-12-09|
 |29|[君はひとりじゃない](song091.html)|2026-11-23|
@@ -41,6 +41,7 @@ title: Top | 3markets セットリスト統計
 {:.table-lives}
 |日付|ライブタイトル|ライブハウス|出演者|コメント|
 |---|------------|----------|-----|------|
+|<span class="nowrap">2026-12-26</span>|[ラブカザマタカフミ2026](live313.html)|[渋谷Spotify O-West](livehouse009.html)|3markets[ ]||
 |<span class="nowrap">2026-12-25</span>|[TOKYO MERRY CHRISTMAS 2026](live317.html)|[下北沢Shangri-La](livehouse012.html)|3markets[ ] / 出演者多数||
 |<span class="nowrap">2026-12-09</span>|[フロムライブハウス by 2ndLINE](live316.html)|[福島LIVE SQUARE 2nd LINE](livehouse164.html)|3markets[ ] / かずき山盛り / 三四少女||
 |<span class="nowrap">2026-12-05</span>|[下北沢にて’26](live315.html)|[下北沢周辺サーキット](livehouse163.html)|3markets[ ] / 出演者多数||
@@ -50,7 +51,6 @@ title: Top | 3markets セットリスト統計
 |<span class="nowrap">2026-11-13</span>|[死んでも夏休みツアー](live298.html)|[新潟CLUB RIVERST](livehouse108.html)|3markets[ ] / 終活クラブ||
 |<span class="nowrap">2026-11-12</span>|[死んでも夏休みツアー](live297.html)|[金沢vanvanV4](livehouse109.html)|3markets[ ] / Gum-9||
 |<span class="nowrap">2026-11-01</span>|[岐療祭2026](live314.html)|[岐阜医療科学大学 関キャンパス](livehouse162.html)|3markets[ ]||
-|<span class="nowrap">2026-10-31</span>|[死んでも夏休みツアー](live296.html)|[福岡OP&#39;s](livehouse132.html)|3markets[ ] / and more||
 
 
 

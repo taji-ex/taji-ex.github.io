@@ -20,6 +20,7 @@ ___
 {:.table-lives}
 |日付|ライブタイトル|ライブハウス|出演者|コメント|
 |---|------------|----------|-----|------|
+|<span class="nowrap">2026-12-26</span>|[ラブカザマタカフミ2026](live313.html)|[渋谷Spotify O-West](livehouse009.html)|3markets[ ]||
 |<span class="nowrap">2026-12-25</span>|[TOKYO MERRY CHRISTMAS 2026](live317.html)|[下北沢Shangri-La](livehouse012.html)|3markets[ ] / 出演者多数||
 |<span class="nowrap">2026-12-09</span>|[フロムライブハウス by 2ndLINE](live316.html)|[福島LIVE SQUARE 2nd LINE](livehouse164.html)|3markets[ ] / かずき山盛り / 三四少女||
 |<span class="nowrap">2026-12-05</span>|[下北沢にて’26](live315.html)|[下北沢周辺サーキット](livehouse163.html)|3markets[ ] / 出演者多数||

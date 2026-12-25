@@ -33,6 +33,7 @@ ___
 |4|[梅田club QUATTRO](livehouse111.html)|2026-09-12|
 |4|[会場未定](livehouse143.html)|2026-10-10|
 |3|[吉祥寺Warp](livehouse005.html)|2025-02-08|
+|3|[渋谷Spotify O-West](livehouse009.html)|2026-12-26|
 |3|[静岡UMBER](livehouse021.html)|2026-09-11|
 |3|[渋谷TAKE OFF 7](livehouse049.html)|2025-12-31|
 |3|[心斎橋BIGCAT](livehouse055.html)|2025-09-11|
@@ -47,7 +48,6 @@ ___
 |3|[渋谷音楽堂](livehouse119.html)|2026-06-05|
 |3|[代々木公園](livehouse123.html)|2026-10-22|
 |2|[渋谷Spotify O-EAST](livehouse007.html)|2025-12-02|
-|2|[渋谷Spotify O-West](livehouse009.html)|2023-09-08|
 |2|[下北沢SHELTER](livehouse013.html)|2023-10-05|
 |2|[仙台MACANA](livehouse019.html)|2026-01-30|
 |2|[名古屋UPSET](livehouse024.html)|2023-08-01|
