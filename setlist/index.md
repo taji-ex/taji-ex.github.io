@@ -41,6 +41,8 @@ title: Top | 3markets セットリスト統計
 {:.table-lives}
 |日付|ライブタイトル|ライブハウス|出演者|コメント|
 |---|------------|----------|-----|------|
+|<span class="nowrap">2026-12-30</span>|[LIVE DI:GA JUDGEMENT 2026](live318.html)|[渋谷club QUATTRO](livehouse002.html)|3markets[ ] / 出演者多数||
+|<span class="nowrap">2026-12-30</span>|[O-Crest 2026 Year End Party](live320.html)|[Spotify O-Crest](livehouse166.html)|3markets[ ] / 出演者多数||
 |<span class="nowrap">2026-12-26</span>|[ラブカザマタカフミ2026](live313.html)|[渋谷Spotify O-West](livehouse009.html)|3markets[ ]||
 |<span class="nowrap">2026-12-25</span>|[TOKYO MERRY CHRISTMAS 2026](live317.html)|[下北沢Shangri-La](livehouse012.html)|3markets[ ] / 出演者多数||
 |<span class="nowrap">2026-12-09</span>|[フロムライブハウス by 2ndLINE](live316.html)|[福島LIVE SQUARE 2nd LINE](livehouse164.html)|3markets[ ] / かずき山盛り / 三四少女||
@@ -49,8 +51,6 @@ title: Top | 3markets セットリスト統計
 |<span class="nowrap">2026-11-20</span>|[死んでも夏休みツアー](live299.html)|[F.A.D Yokohama](livehouse126.html)|3markets[ ] / トンボコープ||
 |<span class="nowrap">2026-11-15</span>|[人には言えない恋ばかり](live308.html)|[秋田Club SWINDLE](livehouse159.html)|3markets[ ] / ペルシカリア||
 |<span class="nowrap">2026-11-13</span>|[死んでも夏休みツアー](live298.html)|[新潟CLUB RIVERST](livehouse108.html)|3markets[ ] / 終活クラブ||
-|<span class="nowrap">2026-11-12</span>|[死んでも夏休みツアー](live297.html)|[金沢vanvanV4](livehouse109.html)|3markets[ ] / Gum-9||
-|<span class="nowrap">2026-11-01</span>|[岐療祭2026](live314.html)|[岐阜医療科学大学 関キャンパス](livehouse162.html)|3markets[ ]||
 
 
 
@@ -66,10 +66,10 @@ title: Top | 3markets セットリスト統計
 |8|[大阪Music Club JANUS](livehouse016.html)|2026-01-31|
 |7|[渋谷Milkyway](livehouse010.html)|2026-06-26|
 |6|[恵比寿LIQUIDROOM](livehouse001.html)|2025-04-13|
+|6|[渋谷club QUATTRO](livehouse002.html)|2026-12-30|
 |6|[吉祥寺Planet K](livehouse003.html)|2024-02-19|
 |6|[下北沢MOSAiC](livehouse011.html)|2026-07-17|
 |6|[新宿LOFT](livehouse041.html)|2026-03-14|
-|5|[渋谷club QUATTRO](livehouse002.html)|2025-03-25|
 |5|[池袋LiveGarage Adm](livehouse006.html)|2026-01-24|
 
 

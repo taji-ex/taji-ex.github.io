@@ -17,10 +17,10 @@ ___
 |8|[大阪Music Club JANUS](livehouse016.html)|2026-01-31|
 |7|[渋谷Milkyway](livehouse010.html)|2026-06-26|
 |6|[恵比寿LIQUIDROOM](livehouse001.html)|2025-04-13|
+|6|[渋谷club QUATTRO](livehouse002.html)|2026-12-30|
 |6|[吉祥寺Planet K](livehouse003.html)|2024-02-19|
 |6|[下北沢MOSAiC](livehouse011.html)|2026-07-17|
 |6|[新宿LOFT](livehouse041.html)|2026-03-14|
-|5|[渋谷club QUATTRO](livehouse002.html)|2025-03-25|
 |5|[池袋LiveGarage Adm](livehouse006.html)|2026-01-24|
 |5|[千葉LOOK](livehouse014.html)|2026-09-23|
 |5|[渋谷WWW](livehouse036.html)|2025-03-21|
@@ -170,6 +170,7 @@ ___
 |1|[岐阜医療科学大学 関キャンパス](livehouse162.html)|2026-11-01|
 |1|[下北沢周辺サーキット](livehouse163.html)|2026-12-05|
 |1|[福島LIVE SQUARE 2nd LINE](livehouse164.html)|2026-12-09|
+|1|[Spotify O-Crest](livehouse166.html)|2026-12-30|
 
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.1/jquery.min.js" integrity="sha512-aVKKRRi/Q/YV+4mjoKBsE4x3H+BkegoM/em46NNlCqNTmUYADjBbeNefNxYV7giUp0VxICtqdrbqU7iVaeZNXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
