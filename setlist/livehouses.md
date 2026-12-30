@@ -170,6 +170,7 @@ ___
 |1|[岐阜医療科学大学 関キャンパス](livehouse162.html)|2026-11-01|
 |1|[下北沢周辺サーキット](livehouse163.html)|2026-12-05|
 |1|[福島LIVE SQUARE 2nd LINE](livehouse164.html)|2026-12-09|
+|1|[幕張メッセ国際展示場](livehouse165.html)|2026-12-31|
 |1|[Spotify O-Crest](livehouse166.html)|2026-12-30|
 
 

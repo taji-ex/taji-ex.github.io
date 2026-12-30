@@ -20,6 +20,7 @@ ___
 {:.table-lives}
 |日付|ライブタイトル|ライブハウス|出演者|コメント|
 |---|------------|----------|-----|------|
+|<span class="nowrap">2026-12-31</span>|[COUNTDOWN JAPAN 26/27 supported by au](live319.html)|[幕張メッセ国際展示場](livehouse165.html)|3markets[ ] / 出演者多数||
 |<span class="nowrap">2026-12-30</span>|[LIVE DI:GA JUDGEMENT 2026](live318.html)|[渋谷club QUATTRO](livehouse002.html)|3markets[ ] / 出演者多数||
 |<span class="nowrap">2026-12-30</span>|[O-Crest 2026 Year End Party](live320.html)|[Spotify O-Crest](livehouse166.html)|3markets[ ] / 出演者多数||
 |<span class="nowrap">2026-12-26</span>|[ラブカザマタカフミ2026](live313.html)|[渋谷Spotify O-West](livehouse009.html)|3markets[ ]||
