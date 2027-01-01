@@ -21,7 +21,7 @@ ___
 :    [渋谷club QUATTRO](livehouse002.html)
 
 公式Tweet
-:    []()
+:    [https://x.com/3markets/status/2138256196553633859](https://x.com/3markets/status/2138256196553633859)
 
 その他コメント
 :    
@@ -29,12 +29,25 @@ ___
 ### セットリスト
 
 
+[![play with spotify](images/spotify-icon.png)](https://open.spotify.com/playlist/6iQuqT3NORrir99YAcdk5T)
 
+
+
+*  1: [ね。](song076.html)
+*  2: [サイゼ](song004.html)
+*  3: [カニ大好き](song079.html)
+*  4: [底辺の恋 - 2025 ver.](song112.html)
+*  5: [あやまれ](song110.html)
+*  6: [整形大賛成](song005.html)
+*  7: [社会のゴミカザマタカフミ](song002.html)
 
 
 ### 追加情報
 
 
+
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">渋谷CLUB QUATTRO<br>ありがとうございました！！<br><br>本日のセットリスト公開中🎧<br>3markets[ ] setlist『LIVE DI:GA JUDGEMENT 2026 』2026.12.30 <a href="https://t.co/rpZDY7jbXK">https://t.co/rpZDY7jbXK</a> <a href="https://t.co/EP4GupEmYx">pic.twitter.com/EP4GupEmYx</a></p>&mdash; 3markets［ ］ (@3markets) <a href="https://x.com/3markets/status/2138256196553633859?ref_src=twsrc%5Etfw">December 30, 2026</a></blockquote>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
 
 

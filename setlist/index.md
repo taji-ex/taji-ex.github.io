@@ -22,16 +22,16 @@ title: Top | 3markets セットリスト統計
 {:.table-song}
 |回数|曲名|最終演奏|
 |---|---|-------|
-|59|[社会のゴミカザマタカフミ](song002.html)|2026-12-09|
-|57|[サイゼ](song004.html)|2026-12-09|
-|56|[整形大賛成](song005.html)|2026-12-09|
-|53|[ね。](song076.html)|2026-12-09|
-|45|[あやまれ](song110.html)|2026-12-05|
-|38|[底辺の恋 - 2025 ver.](song112.html)|2026-12-09|
-|31|[カニ大好き](song079.html)|2026-12-09|
-|29|[君はひとりじゃない](song091.html)|2026-11-23|
-|28|[さよならスーサイド](song013.html)|2026-12-09|
-|25|[でもでもだってちゃん](song116.html)|2026-12-09|
+|64|[社会のゴミカザマタカフミ](song002.html)|2026-12-31|
+|62|[サイゼ](song004.html)|2026-12-31|
+|61|[整形大賛成](song005.html)|2026-12-31|
+|57|[ね。](song076.html)|2026-12-31|
+|49|[あやまれ](song110.html)|2026-12-31|
+|42|[底辺の恋 - 2025 ver.](song112.html)|2026-12-31|
+|33|[カニ大好き](song079.html)|2026-12-30|
+|30|[君はひとりじゃない](song091.html)|2026-12-26|
+|30|[さよならスーサイド](song013.html)|2026-12-30|
+|26|[でもでもだってちゃん](song116.html)|2026-12-26|
 
 
 [もっと読む](songs.html)
@@ -43,7 +43,7 @@ title: Top | 3markets セットリスト統計
 |---|------------|----------|-----|------|
 |<span class="nowrap">2026-12-31</span>|[COUNTDOWN JAPAN 26/27 supported by au](live319.html)|[幕張メッセ国際展示場](livehouse165.html)|3markets[ ] / 出演者多数||
 |<span class="nowrap">2026-12-30</span>|[LIVE DI:GA JUDGEMENT 2026](live318.html)|[渋谷club QUATTRO](livehouse002.html)|3markets[ ] / 出演者多数||
-|<span class="nowrap">2026-12-30</span>|[O-Crest 2026 Year End Party](live320.html)|[Spotify O-Crest](livehouse166.html)|3markets[ ] / 出演者多数||
+|<span class="nowrap">2026-12-30</span>|[O-Crest 2026 Year End Party](live320.html)|[渋谷Spotify O-Crest](livehouse008.html)|3markets[ ] / 出演者多数||
 |<span class="nowrap">2026-12-26</span>|[ラブカザマタカフミ2026](live313.html)|[渋谷Spotify O-West](livehouse009.html)|3markets[ ]||
 |<span class="nowrap">2026-12-25</span>|[TOKYO MERRY CHRISTMAS 2026](live317.html)|[下北沢Shangri-La](livehouse012.html)|3markets[ ] / 出演者多数||
 |<span class="nowrap">2026-12-09</span>|[フロムライブハウス by 2ndLINE](live316.html)|[福島LIVE SQUARE 2nd LINE](livehouse164.html)|3markets[ ] / かずき山盛り / 三四少女||
@@ -62,7 +62,7 @@ title: Top | 3markets セットリスト統計
 |回数|ライブハウス名|最終演奏|
 |---|---|-------|
 |17|[下北沢Shangri-La](livehouse012.html)|2026-12-25|
-|12|[渋谷Spotify O-Crest](livehouse008.html)|2025-12-31|
+|13|[渋谷Spotify O-Crest](livehouse008.html)|2026-12-30|
 |8|[大阪Music Club JANUS](livehouse016.html)|2026-01-31|
 |7|[渋谷Milkyway](livehouse010.html)|2026-06-26|
 |6|[恵比寿LIQUIDROOM](livehouse001.html)|2025-04-13|

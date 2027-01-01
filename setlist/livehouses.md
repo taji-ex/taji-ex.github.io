@@ -13,7 +13,7 @@ ___
 |回数|ライブハウス名|最終演奏|
 |---|---|-------|
 |17|[下北沢Shangri-La](livehouse012.html)|2026-12-25|
-|12|[渋谷Spotify O-Crest](livehouse008.html)|2025-12-31|
+|13|[渋谷Spotify O-Crest](livehouse008.html)|2026-12-30|
 |8|[大阪Music Club JANUS](livehouse016.html)|2026-01-31|
 |7|[渋谷Milkyway](livehouse010.html)|2026-06-26|
 |6|[恵比寿LIQUIDROOM](livehouse001.html)|2025-04-13|
@@ -171,7 +171,6 @@ ___
 |1|[下北沢周辺サーキット](livehouse163.html)|2026-12-05|
 |1|[福島LIVE SQUARE 2nd LINE](livehouse164.html)|2026-12-09|
 |1|[幕張メッセ国際展示場](livehouse165.html)|2026-12-31|
-|1|[Spotify O-Crest](livehouse166.html)|2026-12-30|
 
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.1/jquery.min.js" integrity="sha512-aVKKRRi/Q/YV+4mjoKBsE4x3H+BkegoM/em46NNlCqNTmUYADjBbeNefNxYV7giUp0VxICtqdrbqU7iVaeZNXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>

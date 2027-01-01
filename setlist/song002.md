@@ -11,13 +11,13 @@ ___
 <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" data-text="3markets[ ]セットリスト &gt; 社会のゴミカザマタカフミ" class="twitter-share-button" data-via="3markets" data-hashtags="3markets" data-related="3markets" data-show-count="false">Tweet</a>
 
 演奏回数
-: 272
+: 277
 
 初演奏
 : 2022-01-10
 
 最後の演奏
-: 2026-12-09
+: 2026-12-31
 
 
 
@@ -42,6 +42,11 @@ ___
 {:.table-lives}
 |日付|ライブタイトル|ライブハウス|出演者|コメント|
 |---|------------|----------|-----|------|
+|<span class="nowrap">2026-12-31</span>|[COUNTDOWN JAPAN 26/27 supported by au](live319.html)|[幕張メッセ国際展示場](livehouse165.html)|3markets[ ] / 出演者多数||
+|<span class="nowrap">2026-12-30</span>|[LIVE DI:GA JUDGEMENT 2026](live318.html)|[渋谷club QUATTRO](livehouse002.html)|3markets[ ] / 出演者多数||
+|<span class="nowrap">2026-12-30</span>|[O-Crest 2026 Year End Party](live320.html)|[渋谷Spotify O-Crest](livehouse008.html)|3markets[ ] / 出演者多数||
+|<span class="nowrap">2026-12-26</span>|[ラブカザマタカフミ2026](live313.html)|[渋谷Spotify O-West](livehouse009.html)|3markets[ ]||
+|<span class="nowrap">2026-12-25</span>|[TOKYO MERRY CHRISTMAS 2026](live317.html)|[下北沢Shangri-La](livehouse012.html)|3markets[ ] / 出演者多数||
 |<span class="nowrap">2026-12-09</span>|[フロムライブハウス by 2ndLINE](live316.html)|[福島LIVE SQUARE 2nd LINE](livehouse164.html)|3markets[ ] / かずき山盛り / 三四少女||
 |<span class="nowrap">2026-12-05</span>|[下北沢にて’26](live315.html)|[下北沢周辺サーキット](livehouse163.html)|3markets[ ] / 出演者多数||
 |<span class="nowrap">2026-11-23</span>|[死んでも夏休みツアー](live300.html)|[上諏訪clubrockhearts](livehouse144.html)|3markets[ ] / and more||
