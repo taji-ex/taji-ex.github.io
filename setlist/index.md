@@ -5,6 +5,8 @@ title: Top | 3markets セットリスト統計
 
  <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" data-text="3markets[ ]セットリスト統計" class="twitter-share-button" data-via="3markets" data-hashtags="3markets" data-related="3markets" data-show-count="false">Tweet</a>
 
+2026年をもって更新を停止しました。
+
 記録開始は2022年からです(現在の4人体制になってからのレパートリーが知りたかったのが作る切っ掛けなので)
 
 * [楽曲ランキング](#楽曲ランキング)
