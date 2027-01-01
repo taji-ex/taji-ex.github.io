@@ -29,7 +29,28 @@ ___
 ### セットリスト
 
 
+[![play with spotify](images/spotify-icon.png)](https://open.spotify.com/playlist/53uCgbroMjnZirOP89dfig)
 
+
+
+*  1: [さよならスーサイド](song013.html)
+*  2: [ね。](song076.html)
+*  3: [サイゼ](song004.html)
+*  4: [僕はセックスが出来ない](song006.html)
+*  5: [カニ大好き](song079.html)
+*  6: [底辺の恋 - 2025 ver.](song112.html)
+*  7: [天職](song105.html)
+*  8: [メンヘラ女とクソ男](song072.html)
+*  9: [ムリ(笑)](song099.html)
+*  10: [君はひとりじゃない](song091.html)
+*  11: [超最愛](song109.html)
+*  12: [ホームパーティー](song011.html)
+*  13: [金曜20時、音楽の駅](song125.html)
+*  14: [あやまれ](song110.html)
+*  15: [社会のゴミカザマタカフミ](song002.html)
+*  16: [整形大賛成](song005.html)
+*  17: [INTJ](song096.html)
+*  18: [コンプレックス絶好調](song111.html)
 
 
 ### 追加情報

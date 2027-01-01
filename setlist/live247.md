@@ -29,7 +29,29 @@ ___
 ### セットリスト
 
 
+[![play with spotify](images/spotify-icon.png)](https://open.spotify.com/playlist/6IVHEqfTttkvFuURFba4qH)
 
+
+
+*  1: [ね。](song076.html)
+*  2: [カニ大好き](song079.html)
+*  3: [サイゼ](song004.html)
+*  4: [僕はセックスが出来ない](song006.html)
+*  5: [超最愛](song109.html)
+*  6: [底辺の恋 - 2025 ver.](song112.html)
+*  7: [OBEYA](song021.html)
+*  8: [\1,000,000](song022.html)
+*  9: [君とコンビニ](song024.html)
+*  10: [INTJ](song096.html)
+*  11: [コンプレックス絶好調](song111.html)
+*  12: [君はひとりじゃない](song091.html)
+*  13: [アルバイト](song042.html)
+*  14: [死ぬほどめんどくさい](song018.html)
+*  15: [セブンスター](song020.html)
+*  16: [あやまれ](song110.html)
+*  17: [社会のゴミカザマタカフミ](song002.html)
+*  18: [整形大賛成](song005.html)
+*  19: [天職](song105.html)
 
 
 ### 追加情報

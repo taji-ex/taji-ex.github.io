@@ -29,7 +29,28 @@ ___
 ### セットリスト
 
 
+[![play with spotify](images/spotify-icon.png)](https://open.spotify.com/playlist/4rzgtujnhjTEeqC9S98iNv)
 
+
+
+*  1: [ね。](song076.html)
+*  2: [レモン×](song003.html)
+*  3: [サイゼ](song004.html)
+*  4: [僕はセックスが出来ない](song006.html)
+*  5: [カニ大好き](song079.html)
+*  6: [底辺の恋 - 2025 ver.](song112.html)
+*  7: [天職](song105.html)
+*  8: [愛の返金](song012.html)
+*  9: [INTJ](song096.html)
+*  10: [君はひとりじゃない](song091.html)
+*  11: [罰ゲーム](song071.html)
+*  12: [セブンスター](song020.html)
+*  13: [死ぬほどめんどくさい](song018.html)
+*  14: [あやまれ](song110.html)
+*  15: [超最愛](song109.html)
+*  16: [整形大賛成](song005.html)
+*  17: [コンプレックス絶好調](song111.html)
+*  18: [社会のゴミカザマタカフミ](song002.html)
 
 
 ### 追加情報
